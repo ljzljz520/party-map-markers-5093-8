@@ -1,0 +1,69 @@
+/* 组队地图（试映台主页）与对照件库 */
+.map-hero {
+  display: grid; grid-template-columns: 1.55fr 1fr; gap: 18px; align-items: stretch;
+}
+@media (max-width: 1000px) { .map-hero { grid-template-columns: 1fr; } }
+.map-card { padding: 0; overflow: hidden; position: relative; min-height: 520px; }
+.map-svg { display: block; width: 100%; height: 100%; min-height: 520px; }
+.map-node { cursor: pointer; }
+.map-node .node-core { transition: r .18s ease, filter .18s ease; }
+.map-node:hover .node-core { filter: drop-shadow(0 4px 8px rgba(142,47,34,.45)); }
+.map-node.selected .node-core { stroke: var(--cinnabar); stroke-width: 3.5; }
+.map-node.workshop .node-core { animation: node-breathe 2.2s ease-in-out infinite; transform-origin: center; transform-box: fill-box; }
+@keyframes node-breathe { 0%,100% { filter: drop-shadow(0 0 2px rgba(181,64,47,.5)); } 50% { filter: drop-shadow(0 0 12px rgba(181,64,47,.85)); } }
+.map-path { fill: none; stroke: #b39a63; stroke-width: 3; stroke-dasharray: 2 10; stroke-linecap: round; animation: path-march 26s linear infinite; }
+.map-path.main { stroke: var(--ochre); stroke-width: 4; }
+@keyframes path-march { to { stroke-dashoffset: -240; } }
+.map-label { font-family: var(--serif); fill: var(--ink); font-size: 15px; letter-spacing: 1px; text-anchor: middle; pointer-events: none; }
+.map-label-sub { font-family: var(--sans); fill: var(--ink-faint); font-size: 10.5px; text-anchor: middle; pointer-events: none; }
+.map-badge-text { font-family: var(--sans); font-size: 10px; font-weight: 700; fill: #fff; text-anchor: middle; }
+
+.map-side { display: flex; flex-direction: column; gap: 14px; }
+.node-detail { flex: 1; }
+.node-detail h2 { font-size: 22px; margin: 8px 0 6px; display: flex; align-items: center; gap: 10px; }
+.map-legend { display: flex; gap: 14px; flex-wrap: wrap; font-size: 12.5px; color: var(--ink-soft); padding: 10px 4px 0; }
+.map-legend i { display: inline-block; width: 12px; height: 12px; border-radius: 50%; margin-right: 5px; vertical-align: -1px; }
+
+.map-banner {
+  margin-bottom: 18px; display: flex; align-items: center; gap: 16px; flex-wrap: wrap;
+  background: linear-gradient(120deg, #2f2b22, #4a3f2a); color: #f2e8cf;
+  border-radius: var(--radius); padding: 18px 22px; box-shadow: var(--shadow-sm);
+  border-left: 6px solid var(--cinnabar);
+}
+.map-banner h1 { font-size: 24px; letter-spacing: 3px; }
+.map-banner p { margin: 4px 0 0; color: #d3c49c; font-size: 13.5px; line-height: 1.7; max-width: 760px; }
+.map-banner .btn { margin-left: auto; }
+
+.annotation-layer {
+  margin-top: 16px;
+}
+.annot-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 12px; }
+.annot-item {
+  border: 1px solid var(--panel-line); border-radius: 12px; padding: 12px 14px; background: #fffdf5;
+}
+.annot-item h4 { font-size: 14.5px; margin-bottom: 6px; color: var(--cinnabar-deep); }
+.annot-item .row { font-size: 12.5px; color: var(--ink-soft); line-height: 1.7; }
+.swatch-dot { display: inline-block; width: 14px; height: 14px; border-radius: 4px; border: 1px solid rgba(0,0,0,.25); vertical-align: -2px; margin: 0 5px 0 2px; }
+
+/* 对照件库 */
+.art-layout { display: grid; grid-template-columns: 280px minmax(0, 1fr); gap: 18px; align-items: start; }
+@media (max-width: 900px) { .art-layout { grid-template-columns: minmax(0, 1fr); } }
+.art-list { display: flex; flex-direction: column; gap: 8px; position: sticky; top: 84px; }
+.art-item {
+  text-align: left; border: 1px solid var(--panel-line); background: var(--panel); border-radius: 12px;
+  padding: 12px 14px; cursor: pointer; transition: all .15s; color: var(--ink);
+}
+.art-item:hover { border-color: var(--gold); transform: translateX(3px); }
+.art-item.active { border-color: var(--cinnabar); box-shadow: var(--shadow-sm); background: #fffdf5; }
+.art-item .ai-name { font-family: var(--serif); font-size: 15px; font-weight: 700; }
+.art-item .ai-meta { font-size: 11.5px; color: var(--ink-faint); margin-top: 3px; line-height: 1.5; }
+.art-view { min-height: 520px; min-width: 0; }
+.art-doc { white-space: pre-wrap; overflow-wrap: anywhere; font-family: var(--serif); font-size: 14.5px; line-height: 2; color: var(--ink); }
+.art-json {
+  background: var(--night); color: #e8e0c8; border-radius: 10px; padding: 16px;
+  font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-size: 12.5px; line-height: 1.7;
+  overflow: auto; max-height: 70vh; white-space: pre; max-width: 100%;
+}
+.art-ref-frame { background: #e9e2d0; border: 1px solid var(--panel-line); border-radius: 12px; padding: 14px; text-align: center; }
+.art-ref-frame svg { max-width: 100%; height: auto; border-radius: 6px; box-shadow: var(--shadow-sm); }
+.art-toolbar { display: flex; gap: 8px; flex-wrap: wrap; margin-bottom: 14px; }

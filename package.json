@@ -1,0 +1,18 @@
+{
+  "name": "two-team-color-covenant",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "游戏界面试映台 · 组队地图 · 传画工坊：双队传画的接色公约（可操作、可结算的交互原型与对照件）",
+  "scripts": {
+    "test": "node scripts/selftest.mjs",
+    "build:artifacts": "node scripts/build-artifacts.mjs",
+    "serve": "node scripts/serve.mjs",
+    "smoke": "node scripts/browser-smoke.mjs",
+    "smoke:contrast": "node scripts/browser-smoke-contrast.mjs",
+    "build:artifacts": "node scripts/build-artifacts.mjs"
+  },
+  "devDependencies": {
+    "playwright": "^1.65.2"
+  }
+}

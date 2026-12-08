@@ -1,0 +1,1180 @@
+{
+  "kind": "covenant-run-record",
+  "scenario": "contrast-proof-right-missed-window",
+  "generatedAt": "2026-12-07T23:52:32.284Z",
+  "note": "对照局：同一材料与轮换；唯一色片试右半（34 工秒）越过 40 工秒湿接窗口；缝色不校正；右席四块封存。结果：左席《缝色相连》未达成（湿接失败、缝分 57），右席《块色可重制》达成（100）。",
+  "manifest": {
+    "schema": "two-team-color-covenant/material-manifest@1",
+    "runId": "contrast-proof-right-missed",
+    "createdAt": "2026-12-07T23:52:32.288Z",
+    "materials": {
+      "papers": {
+        "L": {
+          "id": "mi",
+          "name": "米黄笺",
+          "tintHex": "#EBD9B4"
+        },
+        "R": {
+          "id": "xuan",
+          "name": "澄心宣",
+          "tintHex": "#F6F2E7"
+        }
+      },
+      "palettes": {
+        "L": {
+          "id": "GB",
+          "name": "云土匣",
+          "pigments": [
+            "teng",
+            "zhu",
+            "bai"
+          ]
+        },
+        "R": {
+          "id": "GA",
+          "name": "山色匣",
+          "pigments": [
+            "hua",
+            "shiLv",
+            "zhe"
+          ]
+        }
+      },
+      "rotations": 1,
+      "rotationLog": [
+        {
+          "n": 1,
+          "pair": {
+            "papers": {
+              "L": "mi",
+              "R": "xuan"
+            },
+            "palettes": {
+              "L": "GB",
+              "R": "GA"
+            }
+          },
+          "at": 1
+        }
+      ],
+      "jar": {
+        "recipe": [
+          {
+            "pigment": "zhe",
+            "w": 0.5
+          },
+          {
+            "pigment": "teng",
+            "w": 0.3
+          },
+          {
+            "pigment": "hua",
+            "w": 0.3
+          }
+        ],
+        "recipeText": "赭石 0.5 / 藤黄 0.3 / 花青 0.3",
+        "bottomSampleHex": "#9c7d5d"
+      },
+      "swatch": {
+        "target": "R",
+        "cost": 34,
+        "proofHex": "#a5896b",
+        "proofDE": 4.9
+      },
+      "contractsFinal": {
+        "L": "seam",
+        "R": "repro"
+      },
+      "contractHistory": [],
+      "blocks": [
+        {
+          "id": "L1",
+          "name": "左·远岑",
+          "seat": "L",
+          "paper": "mi",
+          "recipe": [
+            {
+              "pigment": "teng",
+              "w": 1
+            }
+          ],
+          "recipeText": "藤黄 1",
+          "sealed": false,
+          "sealedRecipe": null,
+          "finalHex": "#efbe5e"
+        },
+        {
+          "id": "L2",
+          "name": "左·中坡",
+          "seat": "L",
+          "paper": "mi",
+          "recipe": [
+            {
+              "pigment": "zhu",
+              "w": 1
+            }
+          ],
+          "recipeText": "朱砂 1",
+          "sealed": false,
+          "sealedRecipe": null,
+          "finalHex": "#d57556"
+        },
+        {
+          "id": "L3",
+          "name": "左·近岸",
+          "seat": "L",
+          "paper": "mi",
+          "recipe": [
+            {
+              "pigment": "bai",
+              "w": 1
+            }
+          ],
+          "recipeText": "蛤白 1",
+          "sealed": false,
+          "sealedRecipe": null,
+          "finalHex": "#fff1d1"
+        },
+        {
+          "id": "SL",
+          "name": "左缝口",
+          "seat": "L",
+          "paper": "mi",
+          "recipe": [
+            {
+              "pigment": "zhe",
+              "w": 0.5
+            },
+            {
+              "pigment": "teng",
+              "w": 0.3
+            },
+            {
+              "pigment": "hua",
+              "w": 0.3
+            }
+          ],
+          "recipeText": "赭石 0.5 / 藤黄 0.3 / 花青 0.3",
+          "sealed": false,
+          "sealedRecipe": null,
+          "finalHex": "#b69466"
+        },
+        {
+          "id": "R1",
+          "name": "右·远岭",
+          "seat": "R",
+          "paper": "xuan",
+          "recipe": [
+            {
+              "pigment": "hua",
+              "w": 0.6
+            },
+            {
+              "pigment": "shiLv",
+              "w": 0.3
+            },
+            {
+              "pigment": "zhe",
+              "w": 0.2
+            }
+          ],
+          "recipeText": "花青 0.6 / 石绿 0.3 / 赭石 0.2",
+          "sealed": true,
+          "sealedRecipe": [
+            {
+              "pigment": "hua",
+              "w": 0.6
+            },
+            {
+              "pigment": "shiLv",
+              "w": 0.3
+            },
+            {
+              "pigment": "zhe",
+              "w": 0.2
+            }
+          ],
+          "finalHex": "#647c80"
+        },
+        {
+          "id": "R2",
+          "name": "右·中川",
+          "seat": "R",
+          "paper": "xuan",
+          "recipe": [
+            {
+              "pigment": "hua",
+              "w": 0.2
+            },
+            {
+              "pigment": "shiLv",
+              "w": 0.6
+            },
+            {
+              "pigment": "zhe",
+              "w": 0.3
+            }
+          ],
+          "recipeText": "花青 0.2 / 石绿 0.6 / 赭石 0.3",
+          "sealed": true,
+          "sealedRecipe": [
+            {
+              "pigment": "hua",
+              "w": 0.2
+            },
+            {
+              "pigment": "shiLv",
+              "w": 0.6
+            },
+            {
+              "pigment": "zhe",
+              "w": 0.3
+            }
+          ],
+          "finalHex": "#738876"
+        },
+        {
+          "id": "R3",
+          "name": "右·近渚",
+          "seat": "R",
+          "paper": "xuan",
+          "recipe": [
+            {
+              "pigment": "hua",
+              "w": 0.2
+            },
+            {
+              "pigment": "shiLv",
+              "w": 0.3
+            },
+            {
+              "pigment": "zhe",
+              "w": 0.6
+            }
+          ],
+          "recipeText": "花青 0.2 / 石绿 0.3 / 赭石 0.6",
+          "sealed": true,
+          "sealedRecipe": [
+            {
+              "pigment": "hua",
+              "w": 0.2
+            },
+            {
+              "pigment": "shiLv",
+              "w": 0.3
+            },
+            {
+              "pigment": "zhe",
+              "w": 0.6
+            }
+          ],
+          "finalHex": "#8a816d"
+        },
+        {
+          "id": "SR",
+          "name": "右缝口",
+          "seat": "R",
+          "paper": "xuan",
+          "recipe": [
+            {
+              "pigment": "zhe",
+              "w": 0.5
+            },
+            {
+              "pigment": "teng",
+              "w": 0.3
+            },
+            {
+              "pigment": "hua",
+              "w": 0.3
+            }
+          ],
+          "recipeText": "赭石 0.5 / 藤黄 0.3 / 花青 0.3",
+          "sealed": true,
+          "sealedRecipe": [
+            {
+              "pigment": "zhe",
+              "w": 0.5
+            },
+            {
+              "pigment": "teng",
+              "w": 0.3
+            },
+            {
+              "pigment": "hua",
+              "w": 0.3
+            }
+          ],
+          "finalHex": "#a5896b"
+        }
+      ],
+      "unusedReference": "ref-old-seam（未参与任何选定）"
+    },
+    "settlement": {
+      "headline": "右画片（右队）完成了《块色可重制》承诺；另一张画片未通过复测，可对照复盘后复演。",
+      "fulfilledSeats": [
+        "R"
+      ],
+      "jarBottomHex": "#9c7d5d",
+      "seam": {
+        "sLHex": "#b69466",
+        "sRHex": "#a5896b",
+        "pairDE": 10.1,
+        "jarDEL": 11.4,
+        "jarDER": 4.9,
+        "jarDEAvg": 8.2,
+        "continuity": 60,
+        "jarFidelity": 71,
+        "wetScore": 25,
+        "joined": false,
+        "missed": true,
+        "startClock": 9,
+        "deadline": 49,
+        "srPaintedAt": 60,
+        "score": 57,
+        "pass": false
+      },
+      "verdicts": {
+        "L": {
+          "contract": "seam",
+          "contractName": "契约甲 · 缝色相连",
+          "pass": false,
+          "score": 57,
+          "metrics": {
+            "pairDE": 10.1,
+            "jarDE_L": 11.4,
+            "jarDE_R": 4.9,
+            "jarDEAvg": 8.2,
+            "continuity": 60,
+            "jarFidelity": 71,
+            "wetScore": 25,
+            "joined": false
+          },
+          "reasons": [
+            "错过左半湿接时限（60 > 49 工秒），中缝为干接硬边。",
+            "两缝口并置色差 ΔE=10.1（阈值 ≤ 12）。",
+            "两缝口对罐底样复测平均 ΔE=8.2。",
+            "缝色综合分未达承诺线，或跨缝色差超出容差。"
+          ]
+        },
+        "R": {
+          "contract": "repro",
+          "contractName": "契约乙 · 块色可重制",
+          "pass": true,
+          "score": 100,
+          "metrics": {
+            "avgDE": 0,
+            "allSealed": true,
+            "allOk": true,
+            "sealedCount": 4
+          },
+          "reasons": [
+            "已封存配方 4/4 块；重制平均 ΔE=0。",
+            "四块均可凭封存配方在同底纸上重制，颜色复测达标。"
+          ]
+        }
+      }
+    },
+    "actionCount": 26
+  },
+  "actionLog": [
+    {
+      "t": 0,
+      "wall": "2026-12-07T23:52:32.288Z",
+      "type": "create",
+      "detail": "开局：双队传画的接色公约",
+      "materials": {
+        "papers": {
+          "L": "mi",
+          "R": "xuan"
+        },
+        "palettes": {
+          "L": "GB",
+          "R": "GA"
+        }
+      }
+    },
+    {
+      "t": 0,
+      "wall": "2026-12-07T23:52:32.288Z",
+      "type": "phase",
+      "detail": "开场毕，进入备料立约"
+    },
+    {
+      "t": 0,
+      "wall": "2026-12-07T23:52:32.288Z",
+      "type": "rotate",
+      "detail": "第 1 次轮换：两席交换印纸与颜料匣",
+      "pairAfter": {
+        "papers": {
+          "L": "mi",
+          "R": "xuan"
+        },
+        "palettes": {
+          "L": "GB",
+          "R": "GA"
+        }
+      }
+    },
+    {
+      "t": 0,
+      "wall": "2026-12-07T23:52:32.288Z",
+      "type": "jar-seal",
+      "detail": "封罐留底样：赭石0.5 / 藤黄0.3 / 花青0.3 → 罐底样 #9c7d5d",
+      "recipe": [
+        {
+          "pigment": "zhe",
+          "w": 0.5
+        },
+        {
+          "pigment": "teng",
+          "w": 0.3
+        },
+        {
+          "pigment": "hua",
+          "w": 0.3
+        }
+      ],
+      "bottomSample": [
+        156,
+        125,
+        93
+      ],
+      "bottomHex": "#9c7d5d"
+    },
+    {
+      "t": 0,
+      "wall": "2026-12-07T23:52:32.288Z",
+      "type": "phase",
+      "detail": "开画：左席作为上一作者先执半壁，契约已生效（开画后可交换）"
+    },
+    {
+      "t": 3,
+      "wall": "2026-12-07T23:52:32.288Z",
+      "type": "paint",
+      "detail": "落笔 左·远岑：藤黄1（湿色 #d8a23a，预算干色 #efbe5e）",
+      "cost": 3,
+      "clock": 3
+    },
+    {
+      "t": 6,
+      "wall": "2026-12-07T23:52:32.288Z",
+      "type": "paint",
+      "detail": "落笔 左·中坡：朱砂1（湿色 #b5402f，预算干色 #d57556）",
+      "cost": 3,
+      "clock": 6
+    },
+    {
+      "t": 9,
+      "wall": "2026-12-07T23:52:32.288Z",
+      "type": "paint",
+      "detail": "落笔 左·近岸：蛤白1（湿色 #efe7d6，预算干色 #fff1d1）",
+      "cost": 3,
+      "clock": 9
+    },
+    {
+      "t": 12,
+      "wall": "2026-12-07T23:52:32.288Z",
+      "type": "paint",
+      "detail": "落笔 左缝口：赭石0.5·藤黄0.3·花青0.3（湿色 #8c6a45，预算干色 #b69466）",
+      "cost": 3,
+      "clock": 12
+    },
+    {
+      "t": 12,
+      "wall": "2026-12-07T23:52:32.288Z",
+      "type": "wet-start",
+      "detail": "左缝口湿笔落下，湿接时限 40 工秒（截止于钟点 49）"
+    },
+    {
+      "t": 46,
+      "wall": "2026-12-07T23:52:32.288Z",
+      "type": "proof",
+      "detail": "色片在右半余纸（跨席送片候干，34 工秒）试印",
+      "cost": 34,
+      "clock": 46
+    },
+    {
+      "t": 46,
+      "wall": "2026-12-07T23:52:32.288Z",
+      "type": "proof-result",
+      "detail": "试印成样 #a5896b（澄心宣），与罐底样 #9c7d5d 色差 ΔE=4.9",
+      "proof": [
+        165,
+        137,
+        107
+      ],
+      "paper": "xuan",
+      "de": 4.9
+    },
+    {
+      "t": 50,
+      "wall": "2026-12-07T23:52:32.288Z",
+      "type": "handoff",
+      "detail": "左席把共享罐、罐底样与配方台账交给右席（交罐换席）",
+      "cost": 4,
+      "clock": 50
+    },
+    {
+      "t": 50,
+      "wall": "2026-12-07T23:52:32.288Z",
+      "type": "seat-switch",
+      "detail": "右席就案，开始右半作画"
+    },
+    {
+      "t": 51,
+      "wall": "2026-12-07T23:52:32.288Z",
+      "type": "switch",
+      "detail": "席位轮换就座（1 工秒）",
+      "cost": 1,
+      "clock": 51
+    },
+    {
+      "t": 54,
+      "wall": "2026-12-07T23:52:32.288Z",
+      "type": "paint",
+      "detail": "落笔 右·远岭：花青0.6·石绿0.3·赭石0.2（湿色 #405b5d，预算干色 #647c80）",
+      "cost": 3,
+      "clock": 54
+    },
+    {
+      "t": 54,
+      "wall": "2026-12-07T23:52:32.288Z",
+      "type": "recipe-seal",
+      "detail": "封存 右·远岭 配方（hua:0.6|shiLv:0.3|zhe:0.2），可供晾干后重制复测",
+      "block": "R1",
+      "recipe": [
+        {
+          "pigment": "hua",
+          "w": 0.6
+        },
+        {
+          "pigment": "shiLv",
+          "w": 0.3
+        },
+        {
+          "pigment": "zhe",
+          "w": 0.2
+        }
+      ]
+    },
+    {
+      "t": 57,
+      "wall": "2026-12-07T23:52:32.288Z",
+      "type": "paint",
+      "detail": "落笔 右·中川：花青0.2·石绿0.6·赭石0.3（湿色 #526951，预算干色 #738876）",
+      "cost": 3,
+      "clock": 57
+    },
+    {
+      "t": 57,
+      "wall": "2026-12-07T23:52:32.288Z",
+      "type": "recipe-seal",
+      "detail": "封存 右·中川 配方（hua:0.2|shiLv:0.6|zhe:0.3），可供晾干后重制复测",
+      "block": "R2",
+      "recipe": [
+        {
+          "pigment": "hua",
+          "w": 0.2
+        },
+        {
+          "pigment": "shiLv",
+          "w": 0.6
+        },
+        {
+          "pigment": "zhe",
+          "w": 0.3
+        }
+      ]
+    },
+    {
+      "t": 60,
+      "wall": "2026-12-07T23:52:32.288Z",
+      "type": "paint",
+      "detail": "落笔 右·近渚：花青0.2·石绿0.3·赭石0.6（湿色 #6c6048，预算干色 #8a816d）",
+      "cost": 3,
+      "clock": 60
+    },
+    {
+      "t": 60,
+      "wall": "2026-12-07T23:52:32.288Z",
+      "type": "recipe-seal",
+      "detail": "封存 右·近渚 配方（hua:0.2|shiLv:0.3|zhe:0.6），可供晾干后重制复测",
+      "block": "R3",
+      "recipe": [
+        {
+          "pigment": "hua",
+          "w": 0.2
+        },
+        {
+          "pigment": "shiLv",
+          "w": 0.3
+        },
+        {
+          "pigment": "zhe",
+          "w": 0.6
+        }
+      ]
+    },
+    {
+      "t": 63,
+      "wall": "2026-12-07T23:52:32.288Z",
+      "type": "paint",
+      "detail": "落笔 右缝口：赭石0.5·藤黄0.3·花青0.3（湿色 #8c6a45，预算干色 #a5896b）",
+      "cost": 3,
+      "clock": 63
+    },
+    {
+      "t": 63,
+      "wall": "2026-12-07T23:52:32.288Z",
+      "type": "wet-miss",
+      "detail": "右缝落笔时已过湿接时限（Δ钟点 51 > 40）：左缝已干，只能干接，中缝留硬边"
+    },
+    {
+      "t": 63,
+      "wall": "2026-12-07T23:52:32.288Z",
+      "type": "recipe-seal",
+      "detail": "封存 右缝口 配方（hua:0.3|teng:0.3|zhe:0.5），可供晾干后重制复测",
+      "block": "SR",
+      "recipe": [
+        {
+          "pigment": "zhe",
+          "w": 0.5
+        },
+        {
+          "pigment": "teng",
+          "w": 0.3
+        },
+        {
+          "pigment": "hua",
+          "w": 0.3
+        }
+      ]
+    },
+    {
+      "t": 63,
+      "wall": "2026-12-07T23:52:32.288Z",
+      "type": "dry",
+      "detail": "两席画片入晾架：水分收干，纸色与颜料完成最终混色"
+    },
+    {
+      "t": 63,
+      "wall": "2026-12-07T23:52:32.289Z",
+      "type": "settle",
+      "detail": "结算完成：右画片（右队）完成了《块色可重制》承诺；另一张画片未通过复测，可对照复盘后复演。",
+      "result": {
+        "settledAt": "2026-12-07T23:52:32.289Z",
+        "clock": 63,
+        "jarBottomHex": "#9c7d5d",
+        "jarBottomRgb": [
+          156,
+          125,
+          93
+        ],
+        "seam": {
+          "sLHex": "#b69466",
+          "sRHex": "#a5896b",
+          "pairDE": 10.1,
+          "jarDEL": 11.4,
+          "jarDER": 4.9,
+          "jarDEAvg": 8.2,
+          "continuity": 60,
+          "jarFidelity": 71,
+          "wetScore": 25,
+          "joined": false,
+          "missed": true,
+          "startClock": 9,
+          "deadline": 49,
+          "srPaintedAt": 60,
+          "score": 57,
+          "pass": false
+        },
+        "repro": {
+          "L": {
+            "rows": [
+              {
+                "id": "L1",
+                "name": "左·远岑",
+                "sealed": false,
+                "sealedKey": null,
+                "remakeRgb": null,
+                "remakeHex": null,
+                "realHex": "#efbe5e",
+                "dE": null,
+                "ok": false,
+                "score": 0
+              },
+              {
+                "id": "L2",
+                "name": "左·中坡",
+                "sealed": false,
+                "sealedKey": null,
+                "remakeRgb": null,
+                "remakeHex": null,
+                "realHex": "#d57556",
+                "dE": null,
+                "ok": false,
+                "score": 0
+              },
+              {
+                "id": "L3",
+                "name": "左·近岸",
+                "sealed": false,
+                "sealedKey": null,
+                "remakeRgb": null,
+                "remakeHex": null,
+                "realHex": "#fff1d1",
+                "dE": null,
+                "ok": false,
+                "score": 0
+              },
+              {
+                "id": "SL",
+                "name": "左缝口",
+                "sealed": false,
+                "sealedKey": null,
+                "remakeRgb": null,
+                "remakeHex": null,
+                "realHex": "#b69466",
+                "dE": null,
+                "ok": false,
+                "score": 0
+              }
+            ],
+            "score": 0,
+            "allSealed": false,
+            "allOk": false,
+            "avgDE": 0,
+            "pass": false
+          },
+          "R": {
+            "rows": [
+              {
+                "id": "R1",
+                "name": "右·远岭",
+                "sealed": true,
+                "sealedKey": "hua:0.6|shiLv:0.3|zhe:0.2",
+                "remakeRgb": [
+                  100,
+                  124,
+                  128
+                ],
+                "remakeHex": "#647c80",
+                "realHex": "#647c80",
+                "dE": 0,
+                "ok": true,
+                "score": 100
+              },
+              {
+                "id": "R2",
+                "name": "右·中川",
+                "sealed": true,
+                "sealedKey": "hua:0.2|shiLv:0.6|zhe:0.3",
+                "remakeRgb": [
+                  115,
+                  136,
+                  118
+                ],
+                "remakeHex": "#738876",
+                "realHex": "#738876",
+                "dE": 0,
+                "ok": true,
+                "score": 100
+              },
+              {
+                "id": "R3",
+                "name": "右·近渚",
+                "sealed": true,
+                "sealedKey": "hua:0.2|shiLv:0.3|zhe:0.6",
+                "remakeRgb": [
+                  138,
+                  129,
+                  109
+                ],
+                "remakeHex": "#8a816d",
+                "realHex": "#8a816d",
+                "dE": 0,
+                "ok": true,
+                "score": 100
+              },
+              {
+                "id": "SR",
+                "name": "右缝口",
+                "sealed": true,
+                "sealedKey": "hua:0.3|teng:0.3|zhe:0.5",
+                "remakeRgb": [
+                  165,
+                  137,
+                  107
+                ],
+                "remakeHex": "#a5896b",
+                "realHex": "#a5896b",
+                "dE": 0,
+                "ok": true,
+                "score": 100
+              }
+            ],
+            "score": 100,
+            "allSealed": true,
+            "allOk": true,
+            "avgDE": 0,
+            "pass": true
+          }
+        },
+        "regionReport": {
+          "L1": {
+            "id": "L1",
+            "name": "左·远岑",
+            "seat": "L",
+            "kind": "scene",
+            "paper": "mi",
+            "recipe": [
+              {
+                "pigment": "teng",
+                "w": 1
+              }
+            ],
+            "sealedRecipe": null,
+            "expectedRgb": [
+              239,
+              190,
+              94
+            ],
+            "realRgb": [
+              239,
+              190,
+              94
+            ],
+            "dE": 0
+          },
+          "L2": {
+            "id": "L2",
+            "name": "左·中坡",
+            "seat": "L",
+            "kind": "scene",
+            "paper": "mi",
+            "recipe": [
+              {
+                "pigment": "zhu",
+                "w": 1
+              }
+            ],
+            "sealedRecipe": null,
+            "expectedRgb": [
+              213,
+              117,
+              86
+            ],
+            "realRgb": [
+              213,
+              117,
+              86
+            ],
+            "dE": 0
+          },
+          "L3": {
+            "id": "L3",
+            "name": "左·近岸",
+            "seat": "L",
+            "kind": "scene",
+            "paper": "mi",
+            "recipe": [
+              {
+                "pigment": "bai",
+                "w": 1
+              }
+            ],
+            "sealedRecipe": null,
+            "expectedRgb": [
+              255,
+              241,
+              209
+            ],
+            "realRgb": [
+              255,
+              241,
+              209
+            ],
+            "dE": 0
+          },
+          "SL": {
+            "id": "SL",
+            "name": "左缝口",
+            "seat": "L",
+            "kind": "seam",
+            "paper": "mi",
+            "recipe": [
+              {
+                "pigment": "zhe",
+                "w": 0.5
+              },
+              {
+                "pigment": "teng",
+                "w": 0.3
+              },
+              {
+                "pigment": "hua",
+                "w": 0.3
+              }
+            ],
+            "sealedRecipe": null,
+            "expectedRgb": [
+              182,
+              148,
+              102
+            ],
+            "realRgb": [
+              182,
+              148,
+              102
+            ],
+            "dE": 0
+          },
+          "R1": {
+            "id": "R1",
+            "name": "右·远岭",
+            "seat": "R",
+            "kind": "scene",
+            "paper": "xuan",
+            "recipe": [
+              {
+                "pigment": "hua",
+                "w": 0.6
+              },
+              {
+                "pigment": "shiLv",
+                "w": 0.3
+              },
+              {
+                "pigment": "zhe",
+                "w": 0.2
+              }
+            ],
+            "sealedRecipe": [
+              {
+                "pigment": "hua",
+                "w": 0.6
+              },
+              {
+                "pigment": "shiLv",
+                "w": 0.3
+              },
+              {
+                "pigment": "zhe",
+                "w": 0.2
+              }
+            ],
+            "expectedRgb": [
+              100,
+              124,
+              128
+            ],
+            "realRgb": [
+              100,
+              124,
+              128
+            ],
+            "dE": 0
+          },
+          "R2": {
+            "id": "R2",
+            "name": "右·中川",
+            "seat": "R",
+            "kind": "scene",
+            "paper": "xuan",
+            "recipe": [
+              {
+                "pigment": "hua",
+                "w": 0.2
+              },
+              {
+                "pigment": "shiLv",
+                "w": 0.6
+              },
+              {
+                "pigment": "zhe",
+                "w": 0.3
+              }
+            ],
+            "sealedRecipe": [
+              {
+                "pigment": "hua",
+                "w": 0.2
+              },
+              {
+                "pigment": "shiLv",
+                "w": 0.6
+              },
+              {
+                "pigment": "zhe",
+                "w": 0.3
+              }
+            ],
+            "expectedRgb": [
+              115,
+              136,
+              118
+            ],
+            "realRgb": [
+              115,
+              136,
+              118
+            ],
+            "dE": 0
+          },
+          "R3": {
+            "id": "R3",
+            "name": "右·近渚",
+            "seat": "R",
+            "kind": "scene",
+            "paper": "xuan",
+            "recipe": [
+              {
+                "pigment": "hua",
+                "w": 0.2
+              },
+              {
+                "pigment": "shiLv",
+                "w": 0.3
+              },
+              {
+                "pigment": "zhe",
+                "w": 0.6
+              }
+            ],
+            "sealedRecipe": [
+              {
+                "pigment": "hua",
+                "w": 0.2
+              },
+              {
+                "pigment": "shiLv",
+                "w": 0.3
+              },
+              {
+                "pigment": "zhe",
+                "w": 0.6
+              }
+            ],
+            "expectedRgb": [
+              138,
+              129,
+              109
+            ],
+            "realRgb": [
+              138,
+              129,
+              109
+            ],
+            "dE": 0
+          },
+          "SR": {
+            "id": "SR",
+            "name": "右缝口",
+            "seat": "R",
+            "kind": "seam",
+            "paper": "xuan",
+            "recipe": [
+              {
+                "pigment": "zhe",
+                "w": 0.5
+              },
+              {
+                "pigment": "teng",
+                "w": 0.3
+              },
+              {
+                "pigment": "hua",
+                "w": 0.3
+              }
+            ],
+            "sealedRecipe": [
+              {
+                "pigment": "zhe",
+                "w": 0.5
+              },
+              {
+                "pigment": "teng",
+                "w": 0.3
+              },
+              {
+                "pigment": "hua",
+                "w": 0.3
+              }
+            ],
+            "expectedRgb": [
+              165,
+              137,
+              107
+            ],
+            "realRgb": [
+              165,
+              137,
+              107
+            ],
+            "dE": 0
+          }
+        },
+        "verdicts": {
+          "L": {
+            "contract": "seam",
+            "contractName": "契约甲 · 缝色相连",
+            "pass": false,
+            "score": 57,
+            "metrics": {
+              "pairDE": 10.1,
+              "jarDE_L": 11.4,
+              "jarDE_R": 4.9,
+              "jarDEAvg": 8.2,
+              "continuity": 60,
+              "jarFidelity": 71,
+              "wetScore": 25,
+              "joined": false
+            },
+            "reasons": [
+              "错过左半湿接时限（60 > 49 工秒），中缝为干接硬边。",
+              "两缝口并置色差 ΔE=10.1（阈值 ≤ 12）。",
+              "两缝口对罐底样复测平均 ΔE=8.2。",
+              "缝色综合分未达承诺线，或跨缝色差超出容差。"
+            ]
+          },
+          "R": {
+            "contract": "repro",
+            "contractName": "契约乙 · 块色可重制",
+            "pass": true,
+            "score": 100,
+            "metrics": {
+              "avgDE": 0,
+              "allSealed": true,
+              "allOk": true,
+              "sealedCount": 4
+            },
+            "reasons": [
+              "已封存配方 4/4 块；重制平均 ΔE=0。",
+              "四块均可凭封存配方在同底纸上重制，颜色复测达标。"
+            ]
+          }
+        },
+        "fulfilledSeats": [
+          "R"
+        ],
+        "headline": "右画片（右队）完成了《块色可重制》承诺；另一张画片未通过复测，可对照复盘后复演。",
+        "contractHistory": [],
+        "swatch": {
+          "used": true,
+          "target": "R",
+          "cost": 34,
+          "atClock": 46,
+          "proofRgb": [
+            165,
+            137,
+            107
+          ],
+          "proofHex": "#a5896b",
+          "proofDE": 4.9
+        },
+        "rotations": 1
+      }
+    }
+  ]
+}

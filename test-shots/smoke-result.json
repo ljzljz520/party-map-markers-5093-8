@@ -1,0 +1,53 @@
+{
+  "ok": true,
+  "passL": true,
+  "passR": true,
+  "refVisible": true,
+  "artCount": 8,
+  "jsonLen": 34441,
+  "deskMetrics": {
+    "clientW": 848,
+    "clientH": 763,
+    "attrW": 848,
+    "attrH": 763,
+    "rectW": 848,
+    "rectH": 763,
+    "ratio": 0.9
+  },
+  "revealMetrics": {
+    "scrollW": 1440,
+    "innerW": 1440,
+    "sheets": {
+      "juxta-L": {
+        "clientW": 520,
+        "clientH": 468,
+        "attrW": 520,
+        "attrH": 468,
+        "ratio": 0.9
+      },
+      "juxta-R": {
+        "clientW": 520,
+        "clientH": 468,
+        "attrW": 520,
+        "attrH": 468,
+        "ratio": 0.9
+      }
+    }
+  },
+  "deepLinkLayout": {
+    "scrollW": 1440,
+    "innerW": 1440,
+    "preClientW": 896,
+    "preScrollW": 1441
+  },
+  "toastInfo": [
+    {
+      "text": "新一局已开：材料与契约重新选择，未选参照仍只作参照",
+      "opacity": "1"
+    }
+  ],
+  "toastCount": 0,
+  "toastCountAfterWait": 0,
+  "errors": [],
+  "at": "2026-12-08T00:08:50.619Z"
+}

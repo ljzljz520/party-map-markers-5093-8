@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 980 600" width="980" height="600" font-family="'Noto Serif SC','Songti SC',serif">
+<rect width="980" height="600" fill="#EFE7D2"/>
+<text x="490" y="38" text-anchor="middle" font-size="26" fill="#2c2820" letter-spacing="4">金局并置画片 · 试左半 · 湿接成功（引擎干色存档）</text>
+<rect x="30" y="70" width="430" height="430" rx="6" fill="#EBD9B4" stroke="#8a7448" stroke-width="2"/>
+<text x="245" y="528" text-anchor="middle" font-size="17" fill="#57503f">左画片 · 左队（换约后担《块色可重制》100 分）</text>
+<rect x="520" y="70" width="430" height="430" rx="6" fill="#F6F2E7" stroke="#8a7448" stroke-width="2"/>
+<text x="735" y="528" text-anchor="middle" font-size="17" fill="#57503f">右画片 · 右队（换约后担《缝色相连》94 分）</text>
+<rect x="55.8" y="113.0" width="378.4" height="146.2" fill="#ebb371" stroke="rgba(60,48,30,.35)" stroke-width="1.2"/>
+<text x="245.0" y="186.1" text-anchor="middle" font-size="13" fill="#3a352c" opacity="0.92">左·远岑</text>
+<rect x="55.8" y="242.0" width="378.4" height="129.0" fill="#e5a479" stroke="rgba(60,48,30,.35)" stroke-width="1.2"/>
+<text x="245.0" y="306.5" text-anchor="middle" font-size="13" fill="#3a352c" opacity="0.92">左·中坡</text>
+<rect x="55.8" y="379.6" width="378.4" height="107.5" fill="#f1c69b" stroke="rgba(60,48,30,.35)" stroke-width="1.2"/>
+<text x="245.0" y="433.3" text-anchor="middle" font-size="13" fill="#3a352c" opacity="0.92">左·近岸</text>
+<rect x="408.4" y="95.8" width="51.6" height="378.4" fill="#a9896a" stroke="rgba(60,48,30,.35)" stroke-width="1.2"/>
+<text x="434.2" y="285.0" text-anchor="middle" font-size="13" fill="#f7ecd4" opacity="0.92">左缝口</text>
+<rect x="545.8" y="113.0" width="378.4" height="146.2" fill="#647c80" stroke="rgba(60,48,30,.35)" stroke-width="1.2"/>
+<text x="735.0" y="186.1" text-anchor="middle" font-size="13" fill="#f7ecd4" opacity="0.92">右·远岭</text>
+<rect x="545.8" y="242.0" width="378.4" height="129.0" fill="#738876" stroke="rgba(60,48,30,.35)" stroke-width="1.2"/>
+<text x="735.0" y="306.5" text-anchor="middle" font-size="13" fill="#f7ecd4" opacity="0.92">右·中川</text>
+<rect x="545.8" y="379.6" width="378.4" height="107.5" fill="#8a816d" stroke="rgba(60,48,30,.35)" stroke-width="1.2"/>
+<text x="735.0" y="433.3" text-anchor="middle" font-size="13" fill="#f7ecd4" opacity="0.92">右·近渚</text>
+<rect x="520.0" y="95.8" width="51.6" height="378.4" fill="#a8866a" stroke="rgba(60,48,30,.35)" stroke-width="1.2"/>
+<text x="545.8" y="285.0" text-anchor="middle" font-size="13" fill="#f7ecd4" opacity="0.92">右缝口</text>
+<line x1="460" y1="90" x2="460" y2="480" stroke="#3a352c" stroke-width="2" stroke-dasharray="7 7" opacity="0.7"/>
+<rect x="150" y="540" width="64" height="40" rx="7" fill="#9c7d5d" stroke="#6b5a33" stroke-width="1.5"/>
+<text x="182" y="596" text-anchor="middle" font-size="13" fill="#57503f">罐底留样</text>
+<rect x="430" y="540" width="64" height="40" rx="7" fill="#a9896a" stroke="#6b5a33" stroke-width="1.5"/>
+<text x="462" y="596" text-anchor="middle" font-size="13" fill="#57503f">左缝实测 #a9896a ΔE4.8</text>
+<rect x="710" y="540" width="64" height="40" rx="7" fill="#a8866a" stroke="#6b5a33" stroke-width="1.5"/>
+<text x="742" y="596" text-anchor="middle" font-size="13" fill="#57503f">右缝实测 #a8866a ΔE4.6</text>
+<text x="950" y="560" text-anchor="end" font-size="13" fill="#8a8168">跨缝 ΔE 2 ｜ 湿接 成功 ｜ 双契约达成</text>
+</svg>

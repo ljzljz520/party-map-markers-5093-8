@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>游戏界面试映台 · 双队传画的接色公约</title>
+  <meta name="description" content="游戏界面试映台：组队地图新增传画工坊。双队传画的接色公约——轮换颜料印纸、一块试印色片、湿接时限、双契约交换、晾干并置与罐底样复测结算。" />
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%23b5402f'/%3E%3Ctext x='16' y='23' font-size='19' text-anchor='middle' fill='%23f7ecd4' font-family='serif'%3E%E6%98%A0%3C/text%3E%3C/svg%3E" />
+  <link rel="stylesheet" href="css/base.css" />
+  <link rel="stylesheet" href="css/map.css" />
+  <link rel="stylesheet" href="css/workshop.css" />
+</head>
+<body>
+  <header class="topbar">
+    <button class="brand" id="brand-home" aria-label="回到组队地图">
+      <span class="brand-seal">映</span>
+      <span>
+        <span class="brand-title">游戏界面试映台</span><br />
+        <span class="brand-sub">GAME UI PREVIEW STAGE · 组队标图工作台</span>
+      </span>
+    </button>
+    <nav class="nav" id="main-nav">
+      <button class="nav-btn active" data-view="map">组队地图</button>
+      <button class="nav-btn" data-view="workshop">传画工坊<span class="new-dot">新开</span></button>
+      <button class="nav-btn" data-view="artifacts">对照件库</button>
+    </nav>
+  </header>
+
+  <main>
+    <!-- 视图一：原组队地图 + 新增传画工坊 -->
+    <section class="view" id="view-map"></section>
+
+    <!-- 视图二：双队传画的接色公约 -->
+    <section class="view hidden" id="view-workshop"></section>
+
+    <!-- 视图三：对照件库 -->
+    <section class="view hidden" id="view-artifacts"></section>
+  </main>
+
+  <div class="toast-wrap" id="toast-wrap"></div>
+  <div id="modal-root"></div>
+
+  <script type="module" src="js/platform.js"></script>
+</body>
+</html>
